@@ -45,7 +45,8 @@ Raccoons bring new gameplay mechanics such as tree-climbing, item washing, and l
 
 
 ### Gray & Orange Raccoon  
-<img width="460" height="374" alt="raccon3" src="https://github.com/user-attachments/assets/5b511718-aa5f-4281-a53c-0db77e3ef3ba" />
+<img width="458" height="374" alt="raccon4" src="https://github.com/user-attachments/assets/aacc3ef1-696b-4a43-ac3f-a3fcbb44194f" />
+
 
 - **Appearance:** Mix of gray and orange tones, striped back and ringed tail.  
 - **Behavior:** Known for bold behavior, often stealing food from camps or farms.  
@@ -57,7 +58,7 @@ Raccoons bring new gameplay mechanics such as tree-climbing, item washing, and l
 
 
 ### Classic Grey Raccoon  
-<img width="458" height="374" alt="raccon4" src="https://github.com/user-attachments/assets/aacc3ef1-696b-4a43-ac3f-a3fcbb44194f" />
+<img width="460" height="374" alt="raccon3" src="https://github.com/user-attachments/assets/5b511718-aa5f-4281-a53c-0db77e3ef3ba" />
 
 - **Appearance:** Brown-tan coat with darker mask and legs, resembling the Japanese raccoon dog.  
 - **Behavior:** More mystical — said to be tricksters, they may follow players or play dead.  
