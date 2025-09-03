@@ -1,52 +1,73 @@
-A small, peaceful butterfly that brings color and life to your world. It flutters gently through the air, occasionally lands to rest, and avoids players. Different visual variants appear depending on the biome.
+A small, peaceful ambient creature that adds color and life to your world. Butterflies gently flutter through the air, occasionally land to rest, and avoid players. Different visual variants appear depending on the biome.
 
-## Overview
-- Passive ambient creature
-- Appears mainly in fair weather in selected biomes
-- Gently flies, sometimes sits on the ground
-- Avoids players and seeks shelter when it rains
-- Not tameable, not breedable
+---
 
-## Behavior
-- Skittish: Keeps distance and flutters away when approached too closely.
-- Airborne: Flies and hovers, doesn’t take fall damage, avoids water.
-- Landing: Occasionally sits on the ground before taking off again.
-- Weather-aware: During rain it tries to find cover and is less visible outdoors.
-
-Tips for observing:
-- Move slowly and keep a little distance.
-- Best found in fair weather and flower-rich biomes.
-
-## What it does
-- Atmosphere: Adds life, motion, and color to your world.
-- Variety: Multiple color/pattern variants for explorers and screenshot enthusiasts.
-- Purely ambient: No combat, taming, or breeding—just enjoy the wildlife.
+## 📌 Overview
+- Passive ambient mob (no taming, no breeding, no combat)
+- Mostly appears in fair weather
+- Gently flies and sometimes lands
+- Avoids players; seeks shelter when it rains
+- Multiple visual variants per biome
 
 Included examples (depending on mod version): Monarch, Emperor, Rose, White.
 
-## How it works
-- Spawning
-  - Weather: Favors clear weather; during rain butterflies retreat to shelter.
-  - Ground and surroundings: Spawns on suitable surfaces/environments defined by the mod.
-  - Biomes: Specific biomes are set up for spawning; the variant is chosen to match the biome.
-- Movement
-  - Gentle, meandering flight; avoids players; occasional land-and-rest behavior.
-- Variant selection
-  - A variant is chosen when the butterfly spawns (often influenced by biome and internal weighting).
+---
 
-## Creating your own variants
-You can add custom butterfly variants using a Resource Pack (textures) and a Datapack (variant definitions). No programming required.
+## 🧠 Behavior
+- Skittish: Keeps distance and flutters away when approached too closely.
+- Airborne: Flies/hovers, takes no fall damage, avoids water.
+- Rest stops: Occasionally sits on the ground before taking off again.
+- Weather-aware: During rain, butterflies hide and are less visible outdoors.
 
-1) Prepare an image
-- Create a PNG texture for your variant (e.g., butterfly_aurora.png).
+Tips for observing:
+- Move slowly and keep a little distance.
+- Best found in fair weather and flower-rich or bright biomes.
 
-2) Add the texture in your Resource Pack
+---
+
+## 🌱 Spawning
+- Weather: Favors clear weather; during rain, butterflies retreat to shelter.
+- Environment: Spawns on suitable surfaces/environments defined by the mod.
+- Biomes: Specific biomes are set for spawning. The variant is usually chosen to match the biome.
+
+Note: If you don’t see any, check the weather, your biome, or keep a bit more distance.
+
+---
+
+## 🎨 Variants
+Butterflies come in multiple color and pattern variants. Which one appears typically depends on the biome. This creates natural diversity and makes exploring and screenshots more rewarding.
+
+Examples (depending on mod version):
+- Monarch
+- Emperor
+- Rose
+- White
+
+---
+
+## 🔧 How it works
+- On spawn, a variant is selected based on context (e.g., biome).
+- Butterflies are intentionally “ambient”: no attacks, no feeding/taming, no breeding.
+- Movement is light and cautious; they respond to players and weather.
+
+---
+
+## 🧩 Create your own variants (for players)
+You can add custom butterfly variants without coding—using:
+- a Resource Pack (for the texture)
+- a Datapack (for the variant definition)
+
+Step-by-step:
+1) Create a texture
+- Make a PNG file for your variant (e.g., butterfly_aurora.png).
+
+2) Add the texture to your Resource Pack
 - Path: assets/moanimals/textures/entity/butterfly/
 - Example: assets/moanimals/textures/entity/butterfly/butterfly_aurora.png
 
 3) Define the variant in your Datapack
 - Path: data/moanimals/moanimals/butterfly_variant/
-- Create a file like aurora.json to describe your variant:
+- Create a file, e.g., aurora.json, that declares the variant name and texture:
 ```json
 {
   "id": "moanimals:aurora",
@@ -55,9 +76,9 @@ You can add custom butterfly variants using a Resource Pack (textures) and a Dat
 ```
 
 
-Optional fields (if supported by your version):
-- biomes: List of biomes where the variant may spawn.
-- weight: Relative frequency compared to other variants.
+Optional (if supported by your version):
+- biomes: List of biomes where your variant should spawn.
+- weight: How frequently this variant appears compared to others.
 
 Example with options:
 ```json
@@ -74,17 +95,19 @@ Example with options:
 
 
 4) Enable and test
-- Activate your Resource Pack and Datapack, then reload/restart.
-- Search in the specified biomes during fair weather.
+- Activate your Resource Pack and Datapack, then reload the world/game.
+- Look for your variant in the specified biomes during fair weather.
 
 Troubleshooting:
-- Not spawning? Check file paths and names (no spaces, .png), biome entries, and weather.
-- Missing or pink/black texture? Ensure the texture path exactly matches the “texture” entry.
+- Not spawning? Check paths/filenames (no spaces, .png), biome entries, and weather.
+- Pink/black texture? Ensure the texture path exactly matches the “texture” entry.
 
-## FAQ
+---
+
+## ❓ FAQ
 - Can I tame or feed butterflies?
   - No. They are purely ambient.
 - Do they attack or drop special items?
   - No. They are peaceful and decorative.
-- Why don’t I see any right now?
+- Why can’t I see any right now?
   - It might be raining, you may be in an unsupported biome, or you’re too close and they’re flying away.
