@@ -1,4 +1,3 @@
-# 🦝 Raccoon
 The **Raccoon** is a neutral mob concept inspired by real-life raccoons.  
 They are scavengers that sneak around villages and forests at night, looking for food and shiny items.  
 Raccoons bring new gameplay mechanics such as tree-climbing, item washing, and loot interaction.
