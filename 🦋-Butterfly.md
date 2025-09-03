@@ -1,113 +1,79 @@
-A small, peaceful ambient creature that adds color and life to your world. Butterflies gently flutter through the air, occasionally land to rest, and avoid players. Different visual variants appear depending on the biome.
-
----
-
-## 📌 Overview
-- Passive ambient mob (no taming, no breeding, no combat)
-- Mostly appears in fair weather
-- Gently flies and sometimes lands
-- Avoids players; seeks shelter when it rains
-- Multiple visual variants per biome
-
-Included examples (depending on mod version): Monarch, Emperor, Rose, White.
-
----
-
-## 🧠 Behavior
-- Skittish: Keeps distance and flutters away when approached too closely.
-- Airborne: Flies/hovers, takes no fall damage, avoids water.
-- Rest stops: Occasionally sits on the ground before taking off again.
-- Weather-aware: During rain, butterflies hide and are less visible outdoors.
-
-Tips for observing:
-- Move slowly and keep a little distance.
-- Best found in fair weather and flower-rich or bright biomes.
-
----
-
-## 🌱 Spawning
-- Weather: Favors clear weather; during rain, butterflies retreat to shelter.
-- Environment: Spawns on suitable surfaces/environments defined by the mod.
-- Biomes: Specific biomes are set for spawning. The variant is usually chosen to match the biome.
-
-Note: If you don’t see any, check the weather, your biome, or keep a bit more distance.
-
----
-
-## 🎨 Variants
-Butterflies come in multiple color and pattern variants. Which one appears typically depends on the biome. This creates natural diversity and makes exploring and screenshots more rewarding.
-
-Examples (depending on mod version):
-- Monarch
-- Emperor
-- Rose
-- White
-
----
-
-## 🔧 How it works
-- On spawn, a variant is selected based on context (e.g., biome).
-- Butterflies are intentionally “ambient”: no attacks, no feeding/taming, no breeding.
-- Movement is light and cautious; they respond to players and weather.
-
----
-
-## 🧩 Create your own variants (for players)
-You can add custom butterfly variants without coding—using:
-- a Resource Pack (for the texture)
-- a Datapack (for the variant definition)
-
-Step-by-step:
-1) Create a texture
-- Make a PNG file for your variant (e.g., butterfly_aurora.png).
-
-2) Add the texture to your Resource Pack
-- Path: assets/moanimals/textures/entity/butterfly/
-- Example: assets/moanimals/textures/entity/butterfly/butterfly_aurora.png
-
-3) Define the variant in your Datapack
-- Path: data/moanimals/moanimals/butterfly_variant/
-- Create a file, e.g., aurora.json, that declares the variant name and texture:
-```json
-{
-  "id": "moanimals:aurora",
-  "texture": "moanimals:textures/entity/butterfly/butterfly_aurora.png"
-}
-```
+The **Butterfly** is a peaceful ambient mob concept inspired by real-life butterflies.  
+They add atmosphere and immersion to Minecraft’s world by fluttering around flowers, meadows, and forests.  
+Butterflies exist in multiple color variants and bring life to natural biomes.  
 
 
-Optional (if supported by your version):
-- biomes: List of biomes where your variant should spawn.
-- weight: How frequently this variant appears compared to others.
-
-Example with options:
-```json
-{
-  "id": "moanimals:aurora",
-  "texture": "moanimals:textures/entity/butterfly/butterfly_aurora.png",
-  "biomes": [
-    "minecraft:flower_forest",
-    "minecraft:meadow"
-  ],
-  "weight": 5
-}
-```
+## Behavior
+- **Passive mob:** Butterflies never attack players.  
+- **Flower attraction:** Often circles and lands near flowers.  
+- **Flock spawns:** Appear in small groups, creating a lively atmosphere in flower-rich biomes.  
+- **Despawn naturally:** They have a limited lifespan and will eventually disappear, simulating their fragile existence.  
 
 
-4) Enable and test
-- Activate your Resource Pack and Datapack, then reload the world/game.
-- Look for your variant in the specified biomes during fair weather.
+## Variants
 
-Troubleshooting:
-- Not spawning? Check paths/filenames (no spaces, .png), biome entries, and weather.
-- Pink/black texture? Ensure the texture path exactly matches the “texture” entry.
+### Monarch Butterfly
+<img width="309" height="180" alt="image" src="https://github.com/user-attachments/assets/288c8977-44db-4744-b13b-b1d30a3f506d" />
 
----
+- **Appearance:** Bright orange wings with black borders and white spots.  
+- **Biomes:**  
+  - Plains → Wide open spaces filled with flowers.  
+  - Forests → Access to nectar-rich plants.  
+  - Beaches → Open areas
+- **Real-life Reference:** Based on the **Monarch (Danaus plexippus)**, one of the most iconic butterflies of North America. Known for its long migrations.  
 
-## ❓ FAQ
-- Can I tame or feed butterflies?
-  - No. They are purely ambient.
-- Do they attack or drop special items?
-  - No. They are peaceful and decorative.
-- Why can’t I see any right now?
-  - It might be raining, you may be in an unsupported biome, or you’re too close and they’re flying away.
+
+### Emperor Butterfly
+<img width="309" height="180" alt="image" src="https://github.com/user-attachments/assets/bd3e66f4-8ba6-41b8-be73-f33ec18d6848" />
+
+- **Appearance:** Deep blue wings with a shimmering, elegant texture.  
+- **Biomes:**  
+  - Jungle → Dense, humid habitats filled with tropical flowers.  
+- **Real-life Reference:** Inspired by the **Emperor Butterfly (Morpho menelaus / Apatura species)**, known for its striking blue iridescence and regal appearance.  
+
+
+### Common White Butterfly
+<img width="309" height="180" alt="image" src="https://github.com/user-attachments/assets/c9d3b99b-5b6b-43ab-b5c8-2a9a8f88ea48" />
+
+- **Appearance:** White wings with small black spots.  
+- **Biomes:**  
+  - Plains → Wide open spaces filled with flowers.  
+  - Forests → Access to nectar-rich plants.  
+- **Real-life Reference:** Modeled after the **Cabbage White (Pieris rapae)**, a common butterfly often found in gardens worldwide. 
+
+### Common Rose Butterfly
+<img width="337" height="196" alt="image" src="https://github.com/user-attachments/assets/66568465-5b18-40dd-80be-ca61a2395c00" />
+ 
+- **Appearance:** Black wings with bright red spots, giving a striking contrast.  
+- **Biomes:**  
+  - Flower Forest → Bright blossoms attract them in large numbers.  
+  - Mangrove Swamps → Humid, warm and dense.  
+  - Jungles → Humid, flower-dense environments suit their colors.  
+- **Real-life Reference:** Inspired by the **Common Rose (Pachliopta aristolochiae)**, a tropical swallowtail butterfly found in South and Southeast Asia. Known for its red markings and toxic defense, warning predators to stay away.  
+
+
+## Overview
+| Variant             | Appearance                          | Biomes                          |
+|---------------------|-------------------------------------|---------------------------------|
+| Monarch             | Orange wings, black borders         | Plains, Forests, Beach          |
+| Emperor             | Shimmering deep blue, black edges   | Jungle                          |
+| Common White        | White wings, small black dots       | Plains, Forests                 |
+| Common Rose         | Black wings with pink spots         | Flower forest, Mangroves, Jungle|
+
+
+
+## Drops
+- **None** – Butterflies are ambient mobs and cannot be harvested for items.  
+- Their role is purely **aesthetic and atmospheric**.  
+
+
+## Real-life References
+- **Monarch (Danaus plexippus):** Famous for migrations, bright orange patterned wings.  
+- **Emperor Butterfly (Morpho menelaus / Apatura species):** Tropical butterfly with shimmering iridescent blue.  
+- **Cabbage White (Pieris rapae):** Common butterfly, often considered a garden visitor or pest.  
+
+
+## Trivia
+- Butterflies despawn naturally, reflecting their short real-life lifespan.  
+- Variants are biome-tied to mirror real-world butterfly habitats, multiple varíants can spawn per biome.  
+- Their fluttering animation is designed to enhance the world’s ambience without adding combat or utility mechanics.  
