@@ -60,7 +60,33 @@ Butterflies exist in multiple color variants and bring life to natural biomes.
 | Common White        | White wings, small black dots       | Plains, Forests                 |
 | Common Rose         | Black wings with pink spots         | Flower forest, Mangroves, Jungle|
 
+## Adding New Variants
+Butterfly variants are **fully data-driven**. This means new types can be added via datapacks or extensions without changing the base mod.  
 
+To add a new variant, define it in a JSON file inside your datapack, and put it there:  
+```
+NewButterflyVariantDatapack/
+├─ pack.mcmeta
+└─ data/
+   └─ moanimals/
+      └─ butterfly_variant/
+         └─ swallowtail.json
+```
+
+Next create the json file
+```json
+{
+  "texture": "moanimals:textures/entity/butterfly/swallowtail.png",
+  "biomes": [
+    "minecraft:flower_forest",
+    "minecraft:plains"
+  ]
+}
+```
+- texture → Points to the wing texture of the butterfly.
+- biomes → A list of biome IDs where this butterfly can spawn.
+
+Once the datapack is loaded, the new butterfly variant will automatically appear in the game, just like the built-in ones.
 
 ## Drops
 - **None** – Butterflies are ambient mobs and cannot be harvested for items.  
